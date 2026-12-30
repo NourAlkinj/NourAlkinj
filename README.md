@@ -3,10 +3,10 @@ I'm a Software Engineer and Instructor Assistant who loves building web applicat
 
 ##  Featured Experience
 - **Instructor Assistant** at Tishreen & Manara University – 5+ years teaching programming (Java, C++, PHP), graphs, algorithms, system analysis, and information security.
-- **Software Engineer & Backend Developer** – 4+ years building web applications from scratch, including Laravel projects, APIs, database management, testing, and deployment.
+- **Software Engineer & Backend Developer** – 2+ years building web applications from scratch, including Laravel projects, APIs, database management, testing, and deployment.
 
 ##  Get in Touch
-- Email: noor22w2@gmail.com
+- Email: noor22w2@gmail.com, nouralkinj@gmail.com
 - GitHub: [https://github.com/NourAlkinj](https://github.com/NourAlkinj)
 
 ##  Education
